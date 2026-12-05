@@ -30,8 +30,8 @@ An enterprise-grade Clean Energy Monitoring, Governance, and Optimization Web Pl
 - **Comprehensive Scorecard**: Computes daily and monthly:
   - Solar energy generated (kWh)
   - Grid energy consumed (kWh)
-  - Estimated grid cost ($)
-  - Estimated financial savings ($)
+  - Estimated grid costs ($)
+  - Estimated Financial savings ($)
   - Self-consumption percentage (%)
   - Estimated CO2 emissions avoided (kg CO2, using 0.75 kg/kWh clean factor) with trees-planted equivalent.
 - **Interactive Visualizations**: 7-day and 30-day interactive dual-axis Chart.js graphs.
@@ -256,10 +256,10 @@ Helios strictly protects sensitive credentials from version control via `.env` o
    DB_PASSWORD=your_mysql_password
    PORT=8080
    ```
-3. Alternatively, export OS environment variables:
+3. Alternatively, export OS Environment variables:
    ```bash
    export DB_URL="jdbc:mysql://localhost:3306/solar_db?useSSL=false"
-   export DB_USERNAME="root"
+   export DB_USERNAME="your_db_user"
    export DB_PASSWORD="your_password"
    ```
 > **Automatic Embedded Fallback**: If MySQL credentials are not provided or the MySQL service is offline, Helios automatically initializes the in-memory H2 database in MySQL compatibility mode, bootstrapping all tables and seed datasets on the fly!
